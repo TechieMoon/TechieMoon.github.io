@@ -509,27 +509,29 @@
 <section class="hero">
   <div class="hero-grid">
     <div class="hero-main">
-      <div class="eyebrow">Software Engineer Portfolio</div>
+      <div class="eyebrow">AI Agent · Backend Developer</div>
       <h1>문선웅</h1>
       <div class="name-en">Sunwoong Moon</div>
-      <p class="hero-lead">AI 실험을 실제 서비스 형태로 연결하는 개발자</p>
+      <p class="hero-lead">AI 기능을 실제로 쓸 수 있는 서비스로 연결하는 개발자</p>
       <p class="hero-copy">
         기계공학에서 소프트웨어로 전향한 뒤 고려대학교 세종캠퍼스 컴퓨터융합소프트웨어학과로 편입했습니다.
-        편입 후 학업 성취를 빠르게 끌어올려 학과 최우등생 3회와 학장상을 받았고, 모델 실험에 그치지 않고
-        웹 · 카카오톡 · Windows 실행 파일 형태로 결과물을 전달하는 프로젝트를 꾸준히 만들었습니다.
+        편입 후 학과 최우등생 3회와 학장상을 받았고, 모델 실험에 그치지 않고 웹 · 카카오톡 · Windows 실행 파일
+        형태로 결과물을 전달하는 프로젝트를 만들어 왔습니다. 이후 GIST AI학과 석사과정과 한화내일아카데미 ICT 과정을 거치며
+        LLM Agent와 백엔드 쪽으로 방향을 잡았습니다.
       </p>
 
       <div class="chips">
-        <div class="chip"><span class="dot"></span>AI Application</div>
+        <div class="chip"><span class="dot"></span>AI Agent</div>
+        <div class="chip"><span class="dot"></span>LLM 응용 백엔드</div>
+        <div class="chip"><span class="dot"></span>RAG / OpenAI API</div>
+        <div class="chip"><span class="dot"></span>Python / PyTorch</div>
         <div class="chip"><span class="dot"></span>Web / Desktop</div>
-        <div class="chip"><span class="dot"></span>RAG / Realtime API</div>
-        <div class="chip"><span class="dot"></span>PyTorch / Python</div>
-        <div class="chip"><span class="dot"></span>문제 해결 & 실행력</div>
       </div>
 
       <div class="cta-row">
         <a class="btn btn-primary" href="https://github.com/TechieMoon">GitHub</a>
         <a class="btn btn-secondary" href="mailto:startmoon123@gmail.com">startmoon123@gmail.com</a>
+        <a class="btn btn-secondary" href="https://huggingface.co/TechieMoon">Hugging Face</a>
       </div>
     </div>
 
@@ -537,10 +539,9 @@
       <div class="mini-card">
         <p class="side-title">Contact</p>
         <ul class="contact-list">
-          <li><span>Phone</span></li>
           <li><span>Email</span>startmoon123@gmail.com</li>
           <li><span>GitHub</span><a href="https://github.com/TechieMoon">github.com/TechieMoon</a></li>
-          <li><span>Education</span>고려대학교 세종캠퍼스 컴퓨터융합소프트웨어학과 졸업</li>
+          <li><span>Education</span>고려대학교 세종캠퍼스 컴퓨터융합소프트웨어학과 졸업<br>GIST AI학과 석사과정 (휴학)</li>
         </ul>
 
         <div class="stat-grid">
@@ -557,8 +558,8 @@
             <small>학과 최우등생 표창</small>
           </div>
           <div class="stat">
-            <strong>IM2</strong>
-            <small>OPIc English<br>2028.03.20까지 유효</small>
+            <strong>725 · IM2</strong>
+            <small>TOEIC · OPIc English</small>
           </div>
         </div>
       </div>
@@ -588,9 +589,9 @@
       </div>
       <div class="strength">
         <div class="strength-badge">03</div>
-        <h3>학업 실행력이 객관적으로 검증됐습니다</h3>
-        <p>편입 후 연속적인 최우등 성적과 학장상, 학술제 1위 수상으로 빠르게 학습하고 끝까지 완성하는
-        스타일을 증명했습니다.</p>
+        <h3>새 분야를 빠르게 익히고 끝까지 완성합니다</h3>
+        <p>편입 후 연속 최우등 성적과 학장상, 학술제 1위를 받았고, 한화내일아카데미 ICT 과정에서는
+        팀 캡스톤 디자인 우수상을 받았습니다.</p>
       </div>
     </div>
   </div>
@@ -688,7 +689,7 @@
   <div class="section-card">
     <div class="section-header">
       <h2>AI / ML Projects</h2>
-      <p>.</p>
+      <p></p>
     </div>
 
     <article class="project">
@@ -774,6 +775,41 @@
 <section class="section">
   <div class="section-card">
     <div class="section-header">
+      <h2>Other Projects</h2>
+      <p>요구사항·설계·검증 기준은 직접 정하고, 구현은 AI 코딩 도구(Codex, Claude Code)로 진행</p>
+    </div>
+    <ul class="list-compact">
+      <li>
+        <strong>FinSight AI — 공시 기반 재무 분석 Agent (2026.10)</strong>
+        OpenDART로 매출·영업이익을 조회해 Decimal로 계산하고, 공시 원문을 검색해 근거 문장을 인용합니다.
+        LLM이 고른 인용문은 서버가 원문과 일치하는지 다시 확인합니다. 재무 수치 12/12 일치, 오프라인 테스트 76개 통과.
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">ChromaDB</span><span class="tag">OpenDART</span><span class="tag">pytest</span></div>
+        <a href="https://github.com/TechieMoon/finsight-ai">github.com/TechieMoon/finsight-ai</a>
+      </li>
+      <li>
+        <strong>OceanInsight AI — 해양 관측 데이터 분석 Agent (2026.11)</strong>
+        KHOA 관측소 1분 자료를 시간 단위로 정리하고, 장비 판독 실패로 보이는 값을 찾아 결측 처리했습니다.
+        감사에서 나온 결함 4개를 고쳐 수치 답변은 템플릿으로 고정하고 불명확한 질문은 거절하게 했습니다. 테스트 147개.
+        <div class="tags"><span class="tag">Pandas</span><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">Streamlit</span></div>
+        <a href="https://github.com/TechieMoon/oceaninsight-ai">github.com/TechieMoon/oceaninsight-ai</a>
+      </li>
+      <li>
+        <strong>배송대행 어드민 데모 (2026.11)</strong>
+        엑셀 업로드 시 틀린 행을 미리 보여주고 저장 때 서버가 다시 검사합니다. 같은 건을 동시에 고치면 한 명만 저장되고, 상태 변경 이력이 남습니다.
+        단위 테스트 26개, 브라우저 흐름 13단계 테스트.
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Supabase</span><span class="tag">Playwright</span></div>
+        <a href="https://logistics-admin-demo.vercel.app">logistics-admin-demo.vercel.app</a> ·
+        <a href="https://github.com/TechieMoon/logistics-admin-demo">Repository</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<div class="page-break"></div>
+
+<section class="section">
+  <div class="section-card">
+    <div class="section-header">
       <h2>Education · Awards · Credentials</h2>
       <p></p>
     </div>
@@ -782,11 +818,26 @@
       <div class="panel">
         <h3>Education</h3>
         <div class="timeline-item">
+          <strong>한화내일아카데미 ICT 과정</strong>
+          <div class="meta">2026.09 - 2026.11 | 수료</div>
+          <p>팀 캡스톤 디자인 우수상.</p>
+        </div>
+
+        <div class="timeline-item">
+          <strong>GIST AI학과 석사과정</strong>
+          <div class="meta">2026.03 입학 | 2026.09부터 휴학</div>
+          <p>
+            10학점 이수, 평점 3.83 / 4.5. 딥러닝(A+), 컴퓨터비전(A0) 수강.
+            연구실에서 SO-101 로봇 팔로 모방학습(ACT, SmolVLA)을 혼자 짧게 실험해 봤습니다.
+          </p>
+        </div>
+
+        <div class="timeline-item">
           <strong>고려대학교 세종캠퍼스 컴퓨터융합소프트웨어학과</strong>
           <div class="meta">2022.03 - 2025.02 | 공학사</div>
           <p>
             총 139학점, 총평점 4.26 / 4.5 (환산 97.6 / 100).
-            편입 후 학업 성취를 빠르게 끌어올려 2023-2, 2024-1, 2024-2에 최우등 성적을 받았습니다.
+            편입 후 2023-2, 2024-1, 2024-2에 최우등 성적을 받았습니다.
           </p>
           <h4>Relevant Coursework</h4>
           <ul>
@@ -797,10 +848,10 @@
 
         <div class="timeline-item">
           <strong>원광대학교 기계공학과 재학 후 편입</strong>
-          <div class="meta">전공 전환 스토리</div>
+          <div class="meta">2017.03 - 2022.02 | 편입으로 전공 전환</div>
           <p>
             기계공학 기반의 문제 해결 경험을 바탕으로 소프트웨어 분야로 방향을 전환했습니다.
-            편입 이후 학업과 프로젝트 모두에서 빠르게 성과를 만들며 전공 적응력을 증명했습니다.
+            기계공학과 재학 중에도 총평점 4.26 / 4.5를 받았습니다.
           </p>
         </div>
       </div>
@@ -822,6 +873,14 @@
             컴퓨터융합소프트웨어학과 3,4학년 부문
           </li>
           <li>
+            <strong>한화내일아카데미 ICT 캡스톤 디자인 우수상</strong>
+            팀 프로젝트, 2026.11
+          </li>
+          <li>
+            <strong>TOEIC 725</strong>
+            LC 355 / RC 370, 2028.08.23까지 유효
+          </li>
+          <li>
             <strong>OPIc IM2</strong>
             English, 2028.03.20까지 유효
           </li>
@@ -841,11 +900,15 @@
       ChatGPT Voice PC: <a href="https://github.com/TechieMoon/chatgpt-voice-pc">chatgpt-voice-pc</a><br>
       학교 행정조교 챗봇: <a href="https://github.com/TechieMoon/school-administrative-assistant-chatbot">school-administrative-assistant-chatbot</a><br>
       Real / Fake Voice Classifier: <a href="https://github.com/TechieMoon/real_fake_voice_classifier_with_wav2vec">real_fake_voice_classifier_with_wav2vec</a><br>
-      Character Face Classification: <a href="https://github.com/TechieMoon/the-amazing-digital-circus-character-face-classification-with-deep-learning">the-amazing-digital-circus-character-face-classification-with-deep-learning</a>
+      Character Face Classification: <a href="https://github.com/TechieMoon/the-amazing-digital-circus-character-face-classification-with-deep-learning">the-amazing-digital-circus-character-face-classification-with-deep-learning</a><br>
+      FinSight AI: <a href="https://github.com/TechieMoon/finsight-ai">finsight-ai</a><br>
+      OceanInsight AI: <a href="https://github.com/TechieMoon/oceaninsight-ai">oceaninsight-ai</a><br>
+      배송대행 어드민 데모: <a href="https://github.com/TechieMoon/logistics-admin-demo">logistics-admin-demo</a><br>
+      Hugging Face: <a href="https://huggingface.co/TechieMoon">huggingface.co/TechieMoon</a>
     </div>
 
     <div class="footer">
-      
+      마지막 업데이트 2026.11
     </div>
   </div>
 </section>
